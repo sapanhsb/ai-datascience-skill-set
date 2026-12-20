@@ -36,9 +36,32 @@ def count_vowels_consonants(text):
 print(count_vowels_consonants("Hello World"))   # {'vowels': 3, 'consonants': 7}
 print(count_vowels_consonants("Python 3.12!"))  # {'vowels': 1, 'consonants': 5}
 print(count_vowels_consonants("123 !?"))         # {'vowels': 0, 'consonants': 0}
-print(count_vowels_consonants(""))             
-print(count_vowels_consonants("Sapan 5 Gupta"))
+print(count_vowels_consonants(""))               # {'vowels': 0, 'consonants': 0}
+print(count_vowels_consonants("Sapan Gupta"))    # {'vowels': 3, 'consonants': 7}
+
+# %% Cell 3
+# Topic-1 (Strings and Text Processing)
+# Task-3 Advanced (Caesar Cipher)
+def caesar_cipher(text, shift):
+    shift = shift % 26          # Normalize, so shifts like 29 or -3 work
+    result = []
+
+    for ch in text:
+        if ch.isalpha():
+            # Pick the alphabet start ('A' or 'a') to keep the original case
+            base = ord("A") if ch.isupper() else ord("a")
+            # Shift within 0-25, wrap around, then convert back to a character
+            shifted = (ord(ch) - base + shift) % 26
+            result.append(chr(base + shifted))
+        else:
+            result.append(ch)   # Leave spaces, digits, and punctuation alone
+
+    return "".join(result)
 
 
-
-# %% 
+# Test cases
+print(caesar_cipher("Hello, World!", 3))   # Khoor, Zruog!
+print(caesar_cipher("Khoor, Zruog!", -3))  # Hello, World!
+print(caesar_cipher("xyz", 3))             # abc
+print(caesar_cipher("Python 3.12", 0))     # Python 3.12
+print(caesar_cipher("", 5))                # (empty string)
