@@ -1,0 +1,5 @@
+relationship 287fb192-c907-4d24-b5bc-d0590d21924e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: powerbi_sales_charts_dataset.Order_Date
+	toColumn: LocalDateTable_473ae56f-4b74-451c-b562-0e9c1e96b3ef.Date
+

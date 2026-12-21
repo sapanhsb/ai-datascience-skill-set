@@ -1,0 +1,72 @@
+table 'dataset Iris'
+	lineageTag: 3eb50350-ce5b-40c3-964f-d775fe64a174
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: a61d024f-84b0-4f08-8203-57dbe9d9d536
+		summarizeBy: count
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column SepalLengthCm
+		dataType: double
+		lineageTag: 7b75d6bd-363f-4df5-8217-35f7ddff8152
+		summarizeBy: sum
+		sourceColumn: SepalLengthCm
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SepalWidthCm
+		dataType: double
+		lineageTag: 1abfcc60-c527-4797-8033-6717ee54861e
+		summarizeBy: sum
+		sourceColumn: SepalWidthCm
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PetalLengthCm
+		dataType: double
+		lineageTag: ac52a9cf-49fe-46c7-83d6-209ed513134f
+		summarizeBy: sum
+		sourceColumn: PetalLengthCm
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PetalWidthCm
+		dataType: double
+		lineageTag: a616667a-4961-425f-9f99-b06945bd8123
+		summarizeBy: sum
+		sourceColumn: PetalWidthCm
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Species
+		dataType: string
+		lineageTag: a29ab576-29b3-4780-9cb6-8150f89ac386
+		summarizeBy: none
+		sourceColumn: Species
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'dataset Iris' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\91956\Desktop\Dataset\dataset.Iris.csv"),[Delimiter=",", Columns=6, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Id", Int64.Type}, {"SepalLengthCm", type number}, {"SepalWidthCm", type number}, {"PetalLengthCm", type number}, {"PetalWidthCm", type number}, {"Species", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

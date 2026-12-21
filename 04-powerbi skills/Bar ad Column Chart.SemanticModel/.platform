@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Bar ad Column Chart"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a31c0cfe-33c5-48da-9e5c-8cdaa5511538"
+  }
+}
