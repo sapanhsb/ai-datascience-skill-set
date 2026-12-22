@@ -1,0 +1,201 @@
+Order_ID,Order_Date,Region,Category,Sub_Category,Segment,Payment_Mode,Sales,Profit
+ORD-1001,17-10-2026,North,Technology,Accessories,Corporate,UPI,791.06,214.33
+ORD-1002,24-11-2026,North,Office Supplies,Binders,Consumer,Credit Card,55.6,6.66
+ORD-1003,09-09-2026,North,Office Supplies,Paper,Home Office,Cash,103.77,23.53
+ORD-1004,07-01-2025,South,Office Supplies,Binders,Corporate,Net Banking,79.08,26.66
+ORD-1005,11-12-2025,North,Technology,Smartphones,Consumer,Net Banking,2164.49,500.25
+ORD-1006,14-02-2025,West,Office Supplies,Paper,Corporate,Credit Card,229.78,68.66
+ORD-1007,26-09-2026,East,Office Supplies,Paper,Home Office,Credit Card,37.41,4.43
+ORD-1008,24-10-2025,North,Technology,Laptops,Corporate,Net Banking,1297.5,389.55
+ORD-1009,16-06-2025,East,Furniture,Chairs,Home Office,Net Banking,1097.46,279.92
+ORD-1010,15-03-2025,South,Office Supplies,Storage,Consumer,UPI,195.66,25.63
+ORD-1011,18-10-2026,South,Office Supplies,Binders,Consumer,UPI,332.28,96.86
+ORD-1012,15-02-2026,East,Technology,Laptops,Home Office,Net Banking,767.78,153.38
+ORD-1013,21-10-2026,West,Technology,Smartphones,Consumer,UPI,1938.98,410.47
+ORD-1014,22-08-2026,West,Office Supplies,Binders,Corporate,UPI,398.98,36.51
+ORD-1015,21-05-2026,North,Technology,Laptops,Consumer,UPI,2042.57,360.82
+ORD-1016,07-03-2025,West,Furniture,Bookcases,Corporate,Net Banking,1460.96,450.32
+ORD-1017,12-01-2025,North,Office Supplies,Storage,Corporate,Net Banking,62.39,11.26
+ORD-1018,10-04-2026,North,Office Supplies,Storage,Corporate,UPI,212.92,17.44
+ORD-1019,03-10-2026,East,Office Supplies,Storage,Home Office,UPI,78.08,21.77
+ORD-1020,07-07-2026,North,Office Supplies,Binders,Corporate,Credit Card,62.51,9.93
+ORD-1021,11-11-2025,South,Technology,Laptops,Home Office,Credit Card,488.44,95.64
+ORD-1022,12-03-2025,South,Technology,Accessories,Corporate,UPI,883.12,275.29
+ORD-1023,10-03-2026,South,Office Supplies,Storage,Home Office,UPI,290.92,49.37
+ORD-1024,19-11-2026,East,Furniture,Bookcases,Corporate,Credit Card,484.67,33.54
+ORD-1025,22-01-2025,South,Office Supplies,Paper,Consumer,Credit Card,288.98,19.55
+ORD-1026,11-03-2025,North,Furniture,Chairs,Home Office,UPI,525.94,102.89
+ORD-1027,07-07-2026,South,Office Supplies,Storage,Home Office,Cash,112.34,21.56
+ORD-1028,21-02-2026,South,Technology,Laptops,Home Office,Cash,1079.45,187.1
+ORD-1029,25-02-2025,North,Technology,Smartphones,Home Office,Net Banking,2061.3,170.64
+ORD-1030,16-07-2025,South,Office Supplies,Binders,Consumer,Cash,89.73,16.94
+ORD-1031,19-03-2025,West,Office Supplies,Paper,Consumer,Credit Card,388.22,127.3
+ORD-1032,31-08-2025,South,Furniture,Tables,Corporate,UPI,1317.28,422.49
+ORD-1033,18-06-2025,West,Technology,Smartphones,Corporate,Cash,927.55,240.21
+ORD-1034,24-07-2026,West,Technology,Laptops,Corporate,UPI,2431.16,543.98
+ORD-1035,10-07-2026,North,Office Supplies,Binders,Consumer,Credit Card,241.99,48.6
+ORD-1036,28-06-2026,South,Technology,Accessories,Consumer,UPI,450.75,31.73
+ORD-1037,29-08-2025,West,Technology,Accessories,Consumer,Credit Card,1662.64,292.24
+ORD-1038,21-08-2026,East,Furniture,Chairs,Home Office,Net Banking,472.23,79.68
+ORD-1039,19-11-2026,East,Furniture,Tables,Consumer,Credit Card,768.69,268.69
+ORD-1040,13-04-2025,North,Office Supplies,Paper,Home Office,Net Banking,70.33,10.88
+ORD-1041,12-03-2025,South,Furniture,Tables,Consumer,Cash,1275.56,333
+ORD-1042,19-09-2026,North,Office Supplies,Storage,Corporate,Credit Card,376.79,34.02
+ORD-1043,29-04-2025,North,Office Supplies,Storage,Consumer,Net Banking,127.07,14.38
+ORD-1044,18-12-2025,South,Office Supplies,Storage,Corporate,Cash,115.43,37.22
+ORD-1045,22-02-2025,North,Office Supplies,Binders,Corporate,Credit Card,21.35,6.01
+ORD-1046,15-10-2026,East,Technology,Accessories,Corporate,Cash,1534,128.18
+ORD-1047,09-12-2026,South,Office Supplies,Paper,Corporate,UPI,183.32,11.47
+ORD-1048,09-01-2026,North,Furniture,Chairs,Home Office,UPI,1050.36,163.96
+ORD-1049,28-07-2026,West,Office Supplies,Storage,Consumer,UPI,348.55,119.5
+ORD-1050,01-07-2025,West,Technology,Laptops,Home Office,Net Banking,2021.25,350.72
+ORD-1051,17-11-2026,South,Furniture,Chairs,Home Office,Credit Card,666.43,41.06
+ORD-1052,27-04-2026,South,Technology,Smartphones,Corporate,Net Banking,2105.18,655.55
+ORD-1053,17-08-2025,North,Office Supplies,Paper,Corporate,Net Banking,125.87,8.91
+ORD-1054,13-10-2025,East,Office Supplies,Storage,Corporate,Net Banking,376.91,31.89
+ORD-1055,25-09-2025,South,Office Supplies,Binders,Consumer,Credit Card,246.7,37.92
+ORD-1056,18-11-2025,West,Office Supplies,Storage,Consumer,Cash,361.81,38.72
+ORD-1057,15-02-2025,West,Technology,Accessories,Home Office,UPI,1101.29,78.18
+ORD-1058,12-11-2026,East,Office Supplies,Binders,Home Office,Credit Card,293.51,41.12
+ORD-1059,13-11-2025,West,Furniture,Tables,Home Office,Net Banking,898.46,96.63
+ORD-1060,12-11-2026,West,Office Supplies,Storage,Consumer,Net Banking,174.31,52.31
+ORD-1061,08-11-2025,East,Technology,Smartphones,Home Office,Net Banking,1322.97,241.64
+ORD-1062,07-08-2025,West,Office Supplies,Paper,Home Office,Credit Card,127.84,31.85
+ORD-1063,27-09-2026,East,Technology,Laptops,Home Office,Net Banking,794.21,87.16
+ORD-1064,26-01-2025,North,Technology,Smartphones,Home Office,Credit Card,1301.92,411.2
+ORD-1065,13-08-2026,South,Office Supplies,Storage,Corporate,Cash,171.87,16.2
+ORD-1066,06-12-2026,North,Technology,Smartphones,Consumer,UPI,2069.04,535.41
+ORD-1067,21-04-2026,North,Office Supplies,Paper,Consumer,Cash,70.67,13.38
+ORD-1068,28-06-2026,East,Furniture,Bookcases,Home Office,Cash,1271.27,272.51
+ORD-1069,12-06-2025,West,Furniture,Tables,Consumer,Net Banking,1183.85,244.33
+ORD-1070,04-10-2026,South,Furniture,Tables,Consumer,Net Banking,466.57,70.34
+ORD-1071,08-07-2026,North,Technology,Laptops,Consumer,Cash,1826.69,478.46
+ORD-1072,07-03-2025,West,Furniture,Tables,Home Office,Cash,711.3,79.7
+ORD-1073,07-03-2026,West,Office Supplies,Storage,Consumer,Cash,201.25,66.98
+ORD-1074,02-11-2025,West,Furniture,Bookcases,Home Office,UPI,809.11,106.71
+ORD-1075,13-05-2026,North,Furniture,Tables,Home Office,Cash,1127.64,340.72
+ORD-1076,11-05-2025,North,Furniture,Bookcases,Home Office,Credit Card,263.33,47.03
+ORD-1077,18-04-2026,South,Technology,Smartphones,Corporate,Net Banking,765.65,113.36
+ORD-1078,24-01-2026,East,Furniture,Tables,Consumer,Cash,176.17,37.32
+ORD-1079,25-12-2025,South,Office Supplies,Paper,Home Office,Credit Card,306.61,102.68
+ORD-1080,24-07-2025,North,Office Supplies,Paper,Consumer,UPI,199.95,16.86
+ORD-1081,12-08-2025,West,Office Supplies,Binders,Corporate,UPI,250.24,84.86
+ORD-1082,28-04-2025,South,Furniture,Chairs,Home Office,Credit Card,1404,312.73
+ORD-1083,20-01-2026,West,Office Supplies,Paper,Consumer,UPI,58.72,16.54
+ORD-1084,02-12-2026,North,Office Supplies,Paper,Corporate,Cash,271.38,19.18
+ORD-1085,26-10-2026,East,Technology,Smartphones,Corporate,Credit Card,1253.75,198.92
+ORD-1086,16-04-2026,South,Furniture,Chairs,Home Office,Net Banking,981.48,319.85
+ORD-1087,11-05-2026,West,Furniture,Bookcases,Home Office,Net Banking,585.11,72.35
+ORD-1088,30-03-2025,East,Furniture,Chairs,Corporate,Cash,604.14,119.8
+ORD-1089,29-11-2025,South,Furniture,Chairs,Corporate,Net Banking,609.46,191.43
+ORD-1090,20-12-2026,East,Office Supplies,Paper,Home Office,UPI,52.53,13.97
+ORD-1091,16-05-2026,South,Office Supplies,Binders,Home Office,Cash,190.31,10.5
+ORD-1092,29-10-2025,South,Furniture,Bookcases,Consumer,Net Banking,1046.35,168.15
+ORD-1093,21-07-2026,East,Furniture,Bookcases,Home Office,Net Banking,624.94,116.32
+ORD-1094,10-11-2025,East,Technology,Laptops,Home Office,UPI,994.21,271.28
+ORD-1095,08-12-2026,South,Technology,Laptops,Home Office,Cash,908.3,206.07
+ORD-1096,22-06-2026,East,Technology,Laptops,Corporate,UPI,1093.94,153.9
+ORD-1097,01-07-2026,South,Furniture,Chairs,Consumer,Net Banking,1091.51,95.93
+ORD-1098,18-05-2026,North,Technology,Accessories,Corporate,Cash,1353.17,205.97
+ORD-1099,22-02-2025,East,Furniture,Chairs,Consumer,Cash,813.86,181.58
+ORD-1100,04-12-2026,North,Technology,Laptops,Home Office,Net Banking,487.4,60.66
+ORD-1101,26-07-2026,West,Office Supplies,Storage,Home Office,UPI,314.76,51.66
+ORD-1102,30-03-2026,East,Office Supplies,Binders,Corporate,Credit Card,251.66,68.46
+ORD-1103,01-08-2025,South,Furniture,Bookcases,Consumer,UPI,473.82,102.15
+ORD-1104,10-06-2025,North,Furniture,Tables,Home Office,Cash,543.2,64.88
+ORD-1105,17-10-2025,West,Technology,Accessories,Consumer,Net Banking,2033.22,482.93
+ORD-1106,09-11-2026,South,Furniture,Chairs,Home Office,UPI,1024.31,330.36
+ORD-1107,26-05-2025,North,Technology,Laptops,Corporate,Net Banking,1266.14,241.34
+ORD-1108,08-11-2025,West,Furniture,Bookcases,Home Office,Cash,740.97,169.99
+ORD-1109,19-03-2026,East,Office Supplies,Binders,Consumer,Credit Card,106.99,26.99
+ORD-1110,13-08-2026,North,Office Supplies,Binders,Home Office,Credit Card,309.98,31.79
+ORD-1111,16-06-2026,West,Furniture,Chairs,Home Office,Cash,1006.96,198.89
+ORD-1112,04-04-2025,West,Furniture,Tables,Corporate,Net Banking,1054.68,324.12
+ORD-1113,04-12-2025,West,Office Supplies,Binders,Corporate,Cash,329.16,70.78
+ORD-1114,11-04-2026,North,Furniture,Tables,Corporate,Credit Card,1459.75,249.99
+ORD-1115,11-06-2026,North,Office Supplies,Storage,Corporate,Cash,40.6,8.34
+ORD-1116,30-09-2026,West,Office Supplies,Binders,Consumer,UPI,121.48,10.85
+ORD-1117,22-10-2025,West,Office Supplies,Binders,Consumer,Credit Card,389.8,90.69
+ORD-1118,03-09-2025,South,Furniture,Bookcases,Consumer,Cash,275.83,95.9
+ORD-1119,27-04-2025,West,Technology,Accessories,Consumer,Cash,2351.84,323.52
+ORD-1120,07-10-2025,West,Furniture,Tables,Consumer,Cash,894.21,147.61
+ORD-1121,06-09-2026,South,Technology,Smartphones,Corporate,Net Banking,2355.35,476.54
+ORD-1122,03-01-2025,East,Office Supplies,Binders,Home Office,Cash,348.8,64.17
+ORD-1123,11-05-2026,East,Furniture,Bookcases,Home Office,Cash,764.72,112.06
+ORD-1124,13-07-2025,South,Office Supplies,Binders,Consumer,Cash,36.59,10
+ORD-1125,26-01-2026,West,Office Supplies,Storage,Consumer,Cash,386.63,33.97
+ORD-1126,28-08-2026,East,Technology,Smartphones,Consumer,Cash,333.76,31.12
+ORD-1127,02-11-2026,South,Technology,Smartphones,Corporate,Net Banking,1671.17,282.84
+ORD-1128,24-03-2025,East,Office Supplies,Storage,Corporate,Net Banking,258.18,81.64
+ORD-1129,15-05-2026,North,Office Supplies,Paper,Consumer,Net Banking,399.02,109.34
+ORD-1130,21-03-2026,North,Office Supplies,Storage,Consumer,Cash,83.22,11.64
+ORD-1131,30-01-2025,North,Furniture,Chairs,Corporate,Net Banking,656.04,61.45
+ORD-1132,28-06-2026,West,Office Supplies,Storage,Consumer,UPI,86.53,20.15
+ORD-1133,27-01-2026,South,Furniture,Bookcases,Consumer,UPI,772.55,97.49
+ORD-1134,19-09-2025,North,Furniture,Tables,Home Office,UPI,249.71,83.3
+ORD-1135,25-08-2026,East,Office Supplies,Binders,Home Office,Net Banking,193.6,27.23
+ORD-1136,29-01-2026,West,Technology,Laptops,Corporate,Net Banking,1564.59,544.18
+ORD-1137,30-10-2025,North,Office Supplies,Binders,Corporate,Credit Card,235.05,60.11
+ORD-1138,20-02-2025,West,Furniture,Chairs,Home Office,Net Banking,445.66,47.7
+ORD-1139,14-09-2025,South,Office Supplies,Paper,Home Office,Credit Card,137.39,25.04
+ORD-1140,17-08-2026,East,Office Supplies,Paper,Consumer,Net Banking,144.15,25.18
+ORD-1141,25-07-2025,South,Office Supplies,Binders,Home Office,Net Banking,335.58,42.65
+ORD-1142,09-05-2026,East,Office Supplies,Binders,Consumer,Cash,385.9,35.59
+ORD-1143,20-08-2025,West,Office Supplies,Binders,Consumer,Cash,25.29,5.34
+ORD-1144,11-04-2026,East,Office Supplies,Storage,Home Office,Net Banking,242.13,71.85
+ORD-1145,16-01-2026,North,Office Supplies,Paper,Corporate,Credit Card,255.43,85.05
+ORD-1146,02-12-2025,South,Office Supplies,Paper,Home Office,Cash,365.57,51.42
+ORD-1147,23-02-2026,North,Technology,Laptops,Consumer,Net Banking,2491.04,211.33
+ORD-1148,29-08-2025,South,Furniture,Tables,Corporate,Cash,942.91,252.68
+ORD-1149,01-03-2026,North,Furniture,Bookcases,Corporate,Net Banking,194.17,31.29
+ORD-1150,31-03-2026,West,Technology,Smartphones,Consumer,Net Banking,1497.82,514.28
+ORD-1151,03-01-2026,North,Furniture,Tables,Consumer,Credit Card,1431.16,425.42
+ORD-1152,04-04-2025,South,Office Supplies,Storage,Home Office,Credit Card,39.22,5.89
+ORD-1153,09-05-2025,South,Technology,Accessories,Consumer,UPI,2088.72,250.44
+ORD-1154,01-06-2025,North,Furniture,Chairs,Consumer,Net Banking,1227.99,101.9
+ORD-1155,27-01-2025,South,Technology,Smartphones,Consumer,Net Banking,334.72,43.38
+ORD-1156,10-05-2025,West,Office Supplies,Paper,Home Office,Credit Card,200.97,56.96
+ORD-1157,10-06-2026,North,Furniture,Bookcases,Consumer,Credit Card,1131.78,365.14
+ORD-1158,06-11-2026,East,Furniture,Bookcases,Consumer,Credit Card,1498.09,455.7
+ORD-1159,13-03-2026,North,Furniture,Bookcases,Corporate,Credit Card,1364.01,200.01
+ORD-1160,01-06-2025,North,Technology,Smartphones,Home Office,Net Banking,1137.99,260.85
+ORD-1161,29-10-2025,West,Office Supplies,Storage,Corporate,Credit Card,321.38,27.1
+ORD-1162,02-11-2026,South,Furniture,Tables,Consumer,Cash,607.56,113.04
+ORD-1163,02-03-2026,North,Furniture,Tables,Corporate,Net Banking,655.31,62.77
+ORD-1164,01-05-2026,North,Technology,Laptops,Consumer,Cash,512.44,139.2
+ORD-1165,14-05-2025,North,Office Supplies,Storage,Home Office,Net Banking,274.61,47.57
+ORD-1166,13-11-2026,West,Office Supplies,Paper,Corporate,Net Banking,153.63,34.32
+ORD-1167,06-08-2025,South,Office Supplies,Binders,Consumer,Credit Card,153.04,33.19
+ORD-1168,28-04-2025,East,Office Supplies,Paper,Corporate,Credit Card,251.42,62.19
+ORD-1169,12-12-2026,East,Technology,Laptops,Corporate,Net Banking,2327.38,361.46
+ORD-1170,05-07-2025,South,Office Supplies,Storage,Corporate,Credit Card,73.91,17.73
+ORD-1171,01-02-2025,North,Office Supplies,Storage,Consumer,Cash,179.54,27.34
+ORD-1172,14-01-2026,East,Office Supplies,Binders,Home Office,Credit Card,355.67,34.38
+ORD-1173,25-09-2026,North,Office Supplies,Paper,Corporate,Cash,271.54,53.14
+ORD-1174,29-03-2026,West,Furniture,Chairs,Home Office,Credit Card,615.98,51.29
+ORD-1175,26-11-2026,West,Office Supplies,Storage,Corporate,Credit Card,103.8,35.85
+ORD-1176,26-02-2025,North,Technology,Smartphones,Consumer,UPI,1981.15,271.09
+ORD-1177,03-05-2025,North,Furniture,Bookcases,Corporate,UPI,324.4,68.05
+ORD-1178,24-08-2025,East,Technology,Smartphones,Home Office,Credit Card,1259.68,236.73
+ORD-1179,21-03-2025,East,Office Supplies,Binders,Home Office,Cash,289.61,50.77
+ORD-1180,28-04-2025,West,Technology,Smartphones,Consumer,Cash,2130.46,694.38
+ORD-1181,01-04-2025,West,Technology,Laptops,Corporate,Cash,1452.72,245.12
+ORD-1182,14-11-2025,East,Technology,Smartphones,Consumer,Credit Card,1423.06,119.83
+ORD-1183,07-06-2026,South,Furniture,Tables,Home Office,UPI,468.96,44.05
+ORD-1184,22-07-2025,South,Office Supplies,Paper,Home Office,Credit Card,87.32,24.61
+ORD-1185,21-05-2026,West,Office Supplies,Storage,Corporate,Net Banking,348.41,82.98
+ORD-1186,04-06-2025,West,Technology,Smartphones,Corporate,Net Banking,2051.93,466.66
+ORD-1187,27-12-2025,North,Furniture,Tables,Corporate,Credit Card,226.8,67.93
+ORD-1188,20-03-2025,North,Office Supplies,Storage,Home Office,Cash,195.83,42.36
+ORD-1189,12-02-2025,West,Office Supplies,Storage,Consumer,Net Banking,249.9,50.08
+ORD-1190,05-03-2025,West,Technology,Smartphones,Home Office,Credit Card,1410.01,143.49
+ORD-1191,11-09-2025,West,Furniture,Bookcases,Home Office,UPI,641.26,208.65
+ORD-1192,01-02-2026,West,Furniture,Bookcases,Home Office,Credit Card,1215.46,296.81
+ORD-1193,09-03-2025,East,Technology,Accessories,Home Office,Cash,925.12,247.12
+ORD-1194,04-11-2026,South,Furniture,Chairs,Home Office,UPI,1387.61,198.52
+ORD-1195,03-11-2026,West,Technology,Accessories,Home Office,Credit Card,981.08,159.92
+ORD-1196,03-12-2025,South,Office Supplies,Storage,Home Office,Credit Card,265.49,47
+ORD-1197,06-01-2026,North,Furniture,Tables,Consumer,UPI,611.34,171.08
+ORD-1198,16-07-2025,South,Technology,Laptops,Consumer,Net Banking,2157.74,173.36
+ORD-1199,07-07-2026,North,Office Supplies,Binders,Home Office,UPI,246.95,23.78
+ORD-1200,05-07-2025,South,Office Supplies,Binders,Consumer,Cash,158.43,42.12

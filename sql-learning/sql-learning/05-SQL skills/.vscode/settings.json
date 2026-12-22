@@ -1,0 +1,11 @@
+{
+    "sqltools.useNodeRuntime": true,
+    "sqltools.connections": [
+        {
+            "previewLimit": 50000,
+            "driver": "SQLite",
+            "name": "sql_learning",
+            "database": "${workspaceFolder:05-SQL skills}/sql_learning.db"
+        }
+    ]
+}
