@@ -1,0 +1,10 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50000,
+            "driver": "SQLite",
+            "name": "sql_learning",
+            "database": "${workspaceFolder:ai-datascience-skill-set}/05-SQL skills/sql_learning.db"
+        }
+    ]
+}
