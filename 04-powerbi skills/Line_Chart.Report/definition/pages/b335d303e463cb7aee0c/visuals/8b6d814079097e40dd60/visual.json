@@ -1,0 +1,103 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "8b6d814079097e40dd60",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "height": 534.65691172204856,
+    "width": 613.865343088278,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dataset Iris"
+                    }
+                  },
+                  "Property": "Id"
+                }
+              },
+              "queryRef": "dataset Iris.Id",
+              "nativeQueryRef": "Id",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dataset Iris"
+                    }
+                  },
+                  "Property": "Species"
+                }
+              },
+              "queryRef": "dataset Iris.Species",
+              "nativeQueryRef": "Species"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "dataset Iris"
+                        }
+                      },
+                      "Property": "SepalLengthCm"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(dataset Iris.SepalLengthCm)",
+              "nativeQueryRef": "Sum of SepalLengthCm"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "dataset Iris"
+                      }
+                    },
+                    "Property": "SepalLengthCm"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

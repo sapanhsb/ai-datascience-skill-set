@@ -1,0 +1,71 @@
+table Dataset_financial_transactions
+	lineageTag: 45bfb147-962f-4b3b-aea2-53637c294724
+
+	column transaction_id
+		dataType: int64
+		formatString: 0
+		lineageTag: ff8e5ba8-0024-4317-827f-531e77a1c260
+		summarizeBy: sum
+		sourceColumn: transaction_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column amount
+		dataType: int64
+		formatString: 0
+		lineageTag: 3772c3f4-f113-45d1-9275-3566798b80b3
+		summarizeBy: sum
+		sourceColumn: amount
+
+		annotation SummarizationSetBy = Automatic
+
+	column transaction_type
+		dataType: string
+		lineageTag: 2f819358-c2f1-4912-905e-1f114da611eb
+		summarizeBy: none
+		sourceColumn: transaction_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column customer_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 44639d13-9e5b-4e04-af42-4bd17e05a5bd
+		summarizeBy: sum
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column transaction_time
+		dataType: string
+		lineageTag: b79efbc2-bcc6-469d-b33e-aba258de7f19
+		summarizeBy: none
+		sourceColumn: transaction_time
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_fraud
+		dataType: int64
+		formatString: 0
+		lineageTag: a42b0f38-1ae1-4507-83c0-61a9cff6fa1b
+		summarizeBy: sum
+		sourceColumn: is_fraud
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dataset_financial_transactions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\91956\Desktop\Dataset\Dataset_financial_transactions.csv"),[Delimiter=",", Columns=6, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}, {"Column4", type text}, {"Column5", type text}, {"Column6", type text}}),
+				    #"Removed Top Rows" = Table.Skip(#"Changed Type",1),
+				    #"Promoted Headers" = Table.PromoteHeaders(#"Removed Top Rows", [PromoteAllScalars=true]),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Promoted Headers",{{"transaction_id", Int64.Type}, {"amount", Int64.Type}, {"transaction_type", type text}, {"customer_id", Int64.Type}, {"transaction_time", type text}, {"is_fraud", Int64.Type}})
+				in
+				    #"Changed Type1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,97 @@
+table powerbi_sales_charts_dataset
+	lineageTag: beb42d5b-0636-4be4-ad69-83415d4fedee
+
+	column Order_ID
+		dataType: string
+		lineageTag: f560e4c3-d39a-4a2f-ad98-41b1c0f80c8e
+		summarizeBy: none
+		sourceColumn: Order_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order_Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: e727bf27-7fc2-4547-8515-5a47370a2394
+		summarizeBy: none
+		sourceColumn: Order_Date
+
+		variation Variation
+			isDefault
+			relationship: 287fb192-c907-4d24-b5bc-d0590d21924e
+			defaultHierarchy: LocalDateTable_473ae56f-4b74-451c-b562-0e9c1e96b3ef.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Region
+		dataType: string
+		lineageTag: 3e0748b0-b5cf-49b0-9bad-c64971a514d1
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 3dcaa2ad-be75-4e9b-ac79-acd1062b416a
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sub_Category
+		dataType: string
+		lineageTag: 0630d1e4-fe32-4ca4-9a17-c396cdd9995a
+		summarizeBy: none
+		sourceColumn: Sub_Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Segment
+		dataType: string
+		lineageTag: a2de1994-4167-4995-909a-773d3414e4d3
+		summarizeBy: none
+		sourceColumn: Segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column Payment_Mode
+		dataType: string
+		lineageTag: a624a893-58fd-4a0f-924f-aa4102ff365c
+		summarizeBy: none
+		sourceColumn: Payment_Mode
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 5ec78cd2-eecf-4ac0-9f02-86369f95c6e8
+		summarizeBy: sum
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	column Profit
+		dataType: double
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: 4d69f2a9-635c-4e94-a060-1a2d08c5047c
+		summarizeBy: sum
+		sourceColumn: Profit
+
+		annotation SummarizationSetBy = Automatic
+
+	partition powerbi_sales_charts_dataset = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\91956\Desktop\Dataset\powerbi_sales_charts_dataset.csv"),[Delimiter=",", Columns=9, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Order_ID", type text}, {"Order_Date", type date}, {"Region", type text}, {"Category", type text}, {"Sub_Category", type text}, {"Segment", type text}, {"Payment_Mode", type text}, {"Sales", type number}, {"Profit", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

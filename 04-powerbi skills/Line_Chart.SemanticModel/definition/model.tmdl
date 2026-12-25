@@ -1,0 +1,23 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["dataset Iris","Dataset_financial_transactions","powerbi_sales_charts_dataset"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'dataset Iris'
+ref table Dataset_financial_transactions
+ref table powerbi_sales_charts_dataset
+ref table DateTableTemplate_c0ba2ae8-ab82-49cb-bd26-a6adba3e0507
+ref table LocalDateTable_473ae56f-4b74-451c-b562-0e9c1e96b3ef
+
+ref cultureInfo en-US
+
