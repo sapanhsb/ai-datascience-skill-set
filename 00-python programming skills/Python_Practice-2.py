@@ -38,6 +38,7 @@ print(flatten([]))                    # []
 
 
 # %%
+# Cell 3
 # Task -3 (Advanced) (Multi Key Sorting)
 
 def sort_students(students):
